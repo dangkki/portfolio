@@ -16,6 +16,15 @@
   </style>
 </head>
 <body>
-<img src="Image.gif">
+<img id="swap" src="videoframe_503.png">
+<script>
+  const images = ["videoframe_503.png", "videoframe_1074.png"];
+  let index = 0;
+  const img = document.getElementById("swap");
+  setInterval(() => {
+    index = (index + 1) % images.length;
+    img.src = images[index];
+  }, 100);
+</script>
 </body>
 </html>
